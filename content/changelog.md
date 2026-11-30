@@ -14,6 +14,18 @@ Every meaningful documentation change, in one place. Each entry shows what was a
 
 <!-- changelog:entries -->
 
+## November 30, 2026
+
+<!-- changelog-entry:1a97ca3d03fbf7bb -->
+### Corrected Configure Await Final Configuration
+
+**Documentation correction** · Automatically published
+
+The page says to configure "Enrol with User Affinity & Modern Authentication" as a single option, but the source describes configuring User Affinity, selecting "Enroll with User Affinity", then selecting "Setup Assistant with modern authentication".
+
+- **Published to:** [Configure Await Final Configuration](await-final-configuration/configure-await-final-configuration.md)
+- **Source:** [Microsoft Learn](https://learn.microsoft.com/intune/device-enrollment/apple/setup-automated-macos)
+
 ## September 28, 2026
 
 <!-- changelog-entry:01e1863959d1fe44 -->
